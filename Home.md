@@ -49,7 +49,8 @@ var rajaongkir = $().RajaOngkir('basic','<your_api_key>');
 var rajaongkir = $().RajaOngkir('pro','<your_api_key>');
 ```
 **Note:**
-- Starter account type having feature for `province`, `city` and `cost` only.
+- You have to upgrade your account type to `basic` or `pro` to have all these features.
+- Starter account type is having feature for `province`, `city` and `cost` only.
 
 ### Province
 `rajaongkir.province(provinceId)`  
