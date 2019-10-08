@@ -20,7 +20,7 @@ Welcome to the `rajaongkir-jquery` wiki!
   <head></head>
   <body>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/rajaongkir-jquery@1.1.0/src/rajaongkir.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/rajaongkir-jquery@1.1.1/src/rajaongkir.min.js"></script>
     <script>
       // You are able to change starter to basic or pro
       var rajaongkir = $().RajaOngkir('starter','<your_api_key>');
