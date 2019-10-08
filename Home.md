@@ -7,6 +7,7 @@ Welcome to the `rajaongkir-jquery` wiki!
 - [Cost (starter and basic version)](#cost-starter-and-basic-version)
 - [Cost (pro version)](#cost-pro-version)
 - [Subdistrict](#subdistrict)
+- [International Origin](#international-origin)
 
 ### Example in HTML
 ```html
@@ -108,6 +109,20 @@ rajaongkir.cost('501','574','1700','jne','city','subdistrict')
 
 ```javascript
 rajaongkir.subdistrict('39')
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### International Origin
+`rajaongkir.internationalOrigin(cityId,provinceId)`
+- {string} cityId - [`optional`] ID kota/kabupaten
+- {string} provinceId - [`optional`] ID provinsi
+```javascript
+rajaongkir.internationalOrigin()
   .done(function(result,status,xhr) {
     console.log(result);
   })
