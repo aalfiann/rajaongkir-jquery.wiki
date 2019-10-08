@@ -4,6 +4,8 @@ Welcome to the `rajaongkir-jquery` wiki!
 - [Example in HTML](#example-in-html)
 - [Province](#province)
 - [City](#city)
+- [Cost (starter and basic version)](#cost-starter-and-basic-version)
+- [Cost (pro version)](#cost-pro-version)
 
 
 ### Example in HTML
@@ -32,7 +34,7 @@ Welcome to the `rajaongkir-jquery` wiki!
 
 ### Province
 `rajaongkir.province(provinceId)`  
-- {string} provinceId - [optional]  
+- {string} provinceId - [`optional`]  
 Jika ID propinsi kosong maka akan menampilkan semua propinsi di Indonesia. 
 ```javascript
 rajaongkir.province()
@@ -46,11 +48,51 @@ rajaongkir.province()
 
 ### City
 `rajaongkir.city(cityId,provinceId)`  
-- {string} cityId - [optional]
-- {string} provinceId - [optional]  
+- {string} cityId - [`optional`]
+- {string} provinceId - [`optional`]  
 Jika ID kota dan ID propinsi kosong, maka akan menampilkan semua kota/kabupaten di Indonesia. 
 ```javascript
 rajaongkir.city()
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### Cost (starter and basic version)
+`rajaongkir.cost(originId,destinationId,weight,courier)`  
+- {string} originId - ID kota/kabupaten atau kecamatan asal
+- {string} destinationId - ID kota/kabupaten atau kecamatan tujuan
+- {string|int} weight - in gramm
+- {string} courier - Kode kurir: jne, pos, tiki  
+
+```javascript
+rajaongkir.cost('501','114','1700','jne')
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### Cost (pro version)
+`rajaongkir.cost(originId,destinationId,weight,courier,originType,destinationType,length,width,height,diameter)`  
+- {string} originId - ID kota/kabupaten atau kecamatan asal
+- {string} destinationId - ID kota/kabupaten atau kecamatan tujuan
+- {string|int} weight - in gramm
+- {string} courier - Kode kurir: jne, pos, tiki, rpx, esl, pcp, pandu, wahana, sicepat, jnt, pahala, cahaya, sap, jet, indah, dse, slis, first, ncs, star, ninja, lion, idl, rex.
+- {string} originType - Tipe origin: `city` atau `subdistrict`.
+- {string} destinationType - Tipe destination: `city` atau `subdistrict`.
+- {string} length - [`optional`] Dimensi panjang paket kiriman (cm)
+- {string} width - [`optional`] Dimensi lebar paket kiriman (cm)
+- {string} height - [`optional`] Dimensi tinggi paket kiriman (cm)
+- {string} diameter - [`optional`] Dimensi diameter paket kiriman (cm)
+
+```javascript
+rajaongkir.cost('501','574','1700','jne','city','subdistrict')
   .done(function(result,status,xhr) {
     console.log(result);
   })
