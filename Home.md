@@ -9,6 +9,7 @@ Welcome to the `rajaongkir-jquery` wiki!
 - [Subdistrict](#subdistrict)
 - [International Origin](#international-origin)
 - [International Destination](#international-destination)
+- [International Cost](#international-cost)
 
 ### Example in HTML
 ```html
@@ -137,6 +138,25 @@ rajaongkir.internationalOrigin()
 - {string} countryId - [`optional`] ID negara
 ```javascript
 rajaongkir.internationalDestination('108')
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### International Cost
+`rajaongkir.internationalCost(originId,destinationId,weight,courier,length,width,height)`
+- {string} originId - ID kota atau kabupaten asal
+- {string} destinationId - ID negara tujuan
+- {string|int} weight - Berat kiriman dalam gram
+- {string} courier - Kode kurir: pos, tiki, jne, slis, expedito.
+- {string} length - [`optional`] Dimensi panjang paket kiriman
+- {string} width - [`optional`] Dimensi lebar paket kiriman
+- {string} height - [`optional`] Dimensi tinggi paket kiriman
+```javascript
+rajaongkir.internationalCost('152','108',1400,'pos')
   .done(function(result,status,xhr) {
     console.log(result);
   })
