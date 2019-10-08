@@ -8,6 +8,7 @@ Welcome to the `rajaongkir-jquery` wiki!
 - [Cost (pro version)](#cost-pro-version)
 - [Subdistrict](#subdistrict)
 - [International Origin](#international-origin)
+- [International Destination](#international-destination)
 
 ### Example in HTML
 ```html
@@ -123,6 +124,19 @@ rajaongkir.subdistrict('39')
 - {string} provinceId - [`optional`] ID provinsi
 ```javascript
 rajaongkir.internationalOrigin()
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### International Destination
+`rajaongkir.internationalDestination(countryId)`
+- {string} countryId - [`optional`] ID negara
+```javascript
+rajaongkir.internationalDestination('108')
   .done(function(result,status,xhr) {
     console.log(result);
   })
