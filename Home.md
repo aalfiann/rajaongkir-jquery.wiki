@@ -3,6 +3,7 @@ Welcome to the `rajaongkir-jquery` wiki!
 ## Table of Contents
 - [Example in HTML](#example-in-html)
 - [Province](#province)
+- [City](#city)
 
 
 ### Example in HTML
@@ -35,6 +36,21 @@ Welcome to the `rajaongkir-jquery` wiki!
 Jika ID propinsi kosong maka akan menampilkan semua propinsi di Indonesia. 
 ```javascript
 rajaongkir.province()
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### City
+`rajaongkir.city(cityId,provinceId)`  
+- {string} cityId - [optional]
+- {string} provinceId - [optional]  
+Jika ID kota dan ID propinsi kosong, maka akan menampilkan semua kota/kabupaten di Indonesia. 
+```javascript
+rajaongkir.city()
   .done(function(result,status,xhr) {
     console.log(result);
   })
