@@ -19,7 +19,7 @@ Welcome to the `rajaongkir-jquery` wiki!
       rajaongkir.cost('501','114','1700','jne')
       .done(function(result) {
           console.log(result);
-      }).fail(function(err) {
+        }).fail(function(err) {
           console.log(err);
         });
     </script>
