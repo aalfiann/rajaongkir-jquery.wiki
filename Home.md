@@ -16,7 +16,8 @@ Welcome to the `rajaongkir-jquery` wiki!
       var rajaongkir = $().rajaongkir('starter','<your_api_key>');
       
       // Get Cost
-      rajaongkir.cost('501','114','1700','jne').done(function(result) {
+      rajaongkir.cost('501','114','1700','jne')
+     .done(function(result) {
           console.log(result);
       }).fail(function(err) {
           console.log(err);
