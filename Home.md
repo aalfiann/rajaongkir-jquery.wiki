@@ -10,6 +10,8 @@ Welcome to the `rajaongkir-jquery` wiki!
 - [International Origin](#international-origin)
 - [International Destination](#international-destination)
 - [International Cost](#international-cost)
+- [Currency](#currency)
+- [Waybill](#waybill)
 
 ### Example in HTML
 ```html
@@ -157,6 +159,32 @@ rajaongkir.internationalDestination('108')
 - {string} height - [`optional`] Dimensi tinggi paket kiriman
 ```javascript
 rajaongkir.internationalCost('152','108',1400,'pos')
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### Currency
+`rajaongkir.currency()`
+```javascript
+rajaongkir.currency()
+  .done(function(result,status,xhr) {
+    console.log(result);
+  })
+  .fail(function(xhr,status,error) {
+    console.log(xhr.responseText);
+  });
+```
+
+### Waybill
+`rajaongkir.waybill(courier,waybill)`
+- {string} courier - Kode kurir: jne, pos, tiki, wahana, jnt, rpx, sap, sicepat, pcp, jet, dse, first, ninja, lion, idl, rex
+- {string} waybill - Nomor Resi 
+```javascript
+rajaongkir.waybill('jne','SOCAG00183235715')
   .done(function(result,status,xhr) {
     console.log(result);
   })
