@@ -2,6 +2,7 @@ Welcome to the `rajaongkir-jquery` wiki!
 
 ## Table of Contents
 - [Example in HTML](#example-in-html)
+- [RajaOngkir](#rajaongkir)
 - [Province](#province)
 - [City](#city)
 - [Cost (starter and basic version)](#cost-starter-and-basic-version)
@@ -36,6 +37,19 @@ Welcome to the `rajaongkir-jquery` wiki!
   </body>
 </html>
 ```
+
+### RajaOngkir
+To use this RajaOngkir jQuery plugin you need jQuery 3.x.x
+```javascript
+// starter
+var rajaongkir = $().RajaOngkir('starter','<your_api_key>');
+// basic
+var rajaongkir = $().RajaOngkir('basic','<your_api_key>');
+// pro
+var rajaongkir = $().RajaOngkir('pro','<your_api_key>');
+```
+**Note:**
+- Starter account type having feature for `province`, `city` and `cost` only.
 
 ### Province
 `rajaongkir.province(provinceId)`  
