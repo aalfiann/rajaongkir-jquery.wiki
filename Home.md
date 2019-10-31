@@ -38,7 +38,7 @@ Welcome to the `rajaongkir-jquery` wiki!
 </html>
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### RajaOngkir
 To use this RajaOngkir jQuery plugin you need jQuery 3.x.x
@@ -54,7 +54,7 @@ var rajaongkir = $().RajaOngkir('pro','<your_api_key>');
 - You have to upgrade your account type to `basic` or `pro` to have all these features.
 - Starter account type is having feature for `province`, `city` and `cost` only.
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### Province
 `rajaongkir.province(provinceId)`  
@@ -70,7 +70,7 @@ rajaongkir.province()
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### City
 `rajaongkir.city(cityId,provinceId)`  
@@ -87,7 +87,7 @@ rajaongkir.city()
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### Cost (starter and basic version)
 `rajaongkir.cost(originId,destinationId,weight,courier)`  
@@ -106,7 +106,7 @@ rajaongkir.cost('501','114','1700','jne')
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### Cost (pro version)
 `rajaongkir.cost(originId,destinationId,weight,courier,originType,destinationType,length,width,height,diameter)`  
@@ -131,7 +131,7 @@ rajaongkir.cost('501','574','1700','jne','city','subdistrict')
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### Subdistrict
 `rajaongkir.subdistrict(cityId,subId)`
@@ -148,7 +148,7 @@ rajaongkir.subdistrict('39')
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### International Origin
 `rajaongkir.internationalOrigin(cityId,provinceId)`
@@ -164,7 +164,7 @@ rajaongkir.internationalOrigin()
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### International Destination
 `rajaongkir.internationalDestination(countryId)`
@@ -179,7 +179,7 @@ rajaongkir.internationalDestination('108')
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### International Cost
 `rajaongkir.internationalCost(originId,destinationId,weight,courier,length,width,height)`
@@ -200,7 +200,7 @@ rajaongkir.internationalCost('152','108',1400,'pos')
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### Currency
 `rajaongkir.currency()`
@@ -214,7 +214,7 @@ rajaongkir.currency()
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
 
 ### Waybill
 `rajaongkir.waybill(courier,waybill)`
@@ -230,4 +230,4 @@ rajaongkir.waybill('jne','SOCAG00183235715')
   });
 ```
 
-> [Back to top]('#table-of-contents')
+> [Back to top](#table-of-contents)
